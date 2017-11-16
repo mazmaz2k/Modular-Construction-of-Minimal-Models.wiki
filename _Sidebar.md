@@ -13,7 +13,7 @@
   * [[Iteration 3 -Tests|Iteration 3 -TESTS]]
   * [[Iteration 4 Final Review | Iteration 4 Final Review]]
 * [[ Documents ]]
-* [[Project Management Board]]
+* [Project Management Board](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/projects/1)
 * Manuals:
   * [[User Manual|User Manual#User Manual]]
   * [[Developer Manual|Developer Manual#Developer Manual]]
