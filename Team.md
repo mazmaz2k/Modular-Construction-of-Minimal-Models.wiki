@@ -14,7 +14,7 @@ We are 2 students in the JCE, some religious some secular.
 every student came from different culture,and we all at different age.
 Some of us born and raised at outside Israel,some currently live outside Jerusalem .
 we all have different stare of mind.
-Each Student has a strong and a weak side at coding and understanding, so in our group,each group member helps each other to gain extra knowledge and abilities.
+Each Student has a strong and a weak side at coding and understanding,each  member helps each other to gain extra knowledge and abilities.
 
 
 
