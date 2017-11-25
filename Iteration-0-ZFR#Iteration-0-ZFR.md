@@ -21,14 +21,13 @@ In this document we are doing the research required to finalize and publish our 
  
 ## Documentaion
 ### User Manual
-https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual
+https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/User-Manual%23User-Manual#User-Manual
 ### Developer Manual
-https://github.com/mazmaz2k/jlm.fm/wiki/Developer-Manual#Developer-Manual
+https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Developer-Manual#Developer-Manual
 ### SRS - documentation
-https://github.com/mazmaz2k/jlm.fm/wiki/SRS#srs
+https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SRS%23srs#srs
 ### SDS - documentation
-https://github.com/mazmaz2k/jlm.fm/wiki/SDS#sds
-## Task Management
+https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SDS%23sds#sds## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation
 The final release date we estimate by 20.06.2018.
