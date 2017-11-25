@@ -29,16 +29,16 @@ after that we will work closely with our mentors contact to produce a pleasing s
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 1 | Delay of development processes in building data structures. | Medium | Using existing data structures <br/> on the Internet. |
 | 2 | New Team | Low | Diversity will help us overcome problems |
-| 3 | One of the team members will be unreachable  | Medium |Explain the significance <br/>of the project and one can cover the other |
-| 4 | Lack of punctuality| Low |Meeting with the client once a week to check the progress |
+| 3 | The algorithm for decomposing the largest bonding component will not break the binding element equally| Low | We'll try to break down with a few vertices.<br/> We will still improve the running time after decomposition.|
+| 4 | There is not a large set of rules that we know  the inefficient running time for his solution| Medium | Resolve with set of existing <br/>laws that we already have. |
 | 5 | Lack of experience with the framework | High | Get assistance from the lecturer and from the Internet.  |
-| 6 | The client expectation will be very high | Medium | We will reach a compromise with the client |
-| 7 | The client is not sure about his final product  | High | We will suggest him few ideas about the application. |
-| 8 | The client server will collapse with large amount of users| High | We will suggest him to buy better server. |
-| 9 | Our app design will be rejected by the client   | Low| We will talk about the design  after the meeting of the prototype. |
-| 10 | Our app functionality  will be rejected by the client  | Medium | We will talk about the design  on the first meeting and keep in touch on regular basis. |
+| 6 | The synchronization of the graph class and the <br/> structure of the data structure of the rules will not work | High | The work on building the departments will be done in full coordination.|
+| 7 | Choosing the working environment and programming language  <br/> is not suitable for running a large set of rules  | Low | Enough that the theory will work then the code can be passed to a variety <br/> of more efficient programming languages. |
+| 8 | Trying to recover by log file will prove to be ineffective| Medium | we will find more elegant level of code is found for the memory of deleted vertices and rules. |
+| 9 | If no minimum model exists after decomposing the binding element  | Low  | If there is no minimal model, we will use the regular model.. |
+| 10 | Our software functionality  will be rejected by the mentors  | Medium | We will talk about the design on the meetings and keep in touch on regular basis. |
 ## Development
 
 ### Tools
