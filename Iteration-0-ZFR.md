@@ -25,7 +25,7 @@ https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/User-Man
 ### Developer Manual
 https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Developer-Manual#Developer-Manual
 ### SRS - documentation
-https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SRS%23srs#srs
+https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SRS#srs
 ### SDS - documentation
 https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SDS%23sds#sds## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
