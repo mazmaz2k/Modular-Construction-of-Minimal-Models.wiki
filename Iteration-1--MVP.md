@@ -6,11 +6,11 @@ At this Iteration we would have a prototype software complete.
 ## Total Estimation
 We estimate the work length to be at 3 weeks
 The prototype software would:
-* Finish create data structure class for Graph.[link of issue](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/6)
-* Finish create data structure class for Rules.[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/3)
-* Read cnf file and enter it to data structure.[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/8)
+* Finish create data structure class for Graph. [link of issue](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/6)
+* Finish create data structure class for Rules. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/3)
+* Read cnf file and enter it to data structure. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/8)
 * Create Graph class. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/5)
-* Creating LinkedList class.[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/2)
+* Creating LinkedList class. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/2)
 
 At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
 
