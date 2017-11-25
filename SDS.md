@@ -49,6 +49,8 @@ This Document will describe the system architecture.
 ### Behaviour : State Diagrams
 <img src="#" alt="Deployment diagram" width="1000" height="400">
 
+### Behaviour : Sequence Diagrams
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Sequence-Modular%20Construction%20Of%20Minimal%20Models.jpg" alt="Deployment diagram" width="1000" height="400">
 ### Persistence
 <img src="#" alt="Deployment diagram" width="1000" height="400">
 
