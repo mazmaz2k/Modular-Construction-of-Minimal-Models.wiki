@@ -3,7 +3,7 @@
 * Pre-project:
   * [[Inception Planning|Inception-Planning#inception-Planning]]
   * [[Slide SRS|SRS#srs]]
-      * [[SRS Review Summary|SRS Review Summary#srs Review Summary]]
+      * [[SRS Review Summary|SRS Review Summary]]
   * [[SDS|SDS#sds]]
       * [[SDS Review Summary|SDS Review Summary#sds Review Summary]]
 * Iterations:
