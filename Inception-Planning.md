@@ -2,16 +2,15 @@
 
 ### Process
 
-Our first step involves an initial planning and general drawing of the core functionality of our app and the systems at play, our main challenge at this point is to how they should work together. also, we had to set-up our git repository to be able to upload and share data easily with each other.Next step is to write the program core functionality and connect to the JLM.FM server. 
-The third part would be writing a simple user interface as fast as possible to present a functional app to our client so it can give us feedback. after that we will work closely with our client contact to produce a pleasing interface, based on real patients feedback if possible. Finally if there is still time we would add additional features.
+Our first step involves an initial planning and general drawing of the core functionality of our software and the systems at play, our main challenge at this point is to how they should work together. also, we had to set-up our git repository to be able to upload and share data easily with each other.Next step is to write the program core functionality.
+
+The third part is to create data structure for the graph and for the rules , the DS need to be dynamic and need to be linked so we can sand and receive data from one to the other.
+after that we will work closely with our mentors contact to produce a pleasing software , based on their Feedback.  
+
 
 
 ### Initial Feature List
 
-0. Broadcast schedule-Easy and clear user interface.
-1. Play and stop buttons for the radio app-connect remotely to the radio feed.
-2. Galery
-3. Radio Programs- connect remotely to the radio previously feeds(or online stories) that on the server.
 
 ### Initial Planning
 
