@@ -6,6 +6,7 @@ In this iteration we will complete our divided work. create algorithm that rerur
 We estimate the work length to be at 3 weeks
 The software would:
 * Finish write algorithm to find ALL -k-Edge connected component . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/22)
+* create unique graph data structure for gratest connected component . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/26)
 * Finish create algorithm for finding max flow. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/21)
 * Read cnf file and enter it to data structure. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/8)
 * Create Ts method. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/20)
