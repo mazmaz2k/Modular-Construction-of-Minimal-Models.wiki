@@ -11,7 +11,7 @@ The software would:
 * Read cnf file and enter it to data structure. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/8)
 * Create Ts method. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/20)
 * return variables in the strongest connected component that will divide the component. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/23)
-
+* find minimal model for set of rules by using davis putnam algorithm .[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/24)
 
 At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
 
