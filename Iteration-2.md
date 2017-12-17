@@ -12,7 +12,8 @@ The software would:
 * Create Ts method. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/20)
 * return variables in the strongest connected component that will divide the component. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/23)
 * Find minimal model for set of rules by using davis putnam algorithm .[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/24)
-
+* create a GUI class for more visual input and output .[here is issue link] (https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/32)
+* Get source from super graph .[here is issue link] (https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/33)
 At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
 
 ## Retrospective - goals and results:
