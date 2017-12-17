@@ -14,7 +14,9 @@ The software would:
 * Find minimal model for set of rules by using davis putnam algorithm .[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/24)
 * create a GUI class for more visual input and output .[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/32)
 * Get source from super graph .[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/33)
-At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
+* Create a Default HashMap class.[here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/29)
+
+ At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
 
 ## Retrospective - goals and results:
 ### Process, Methods & Tools
