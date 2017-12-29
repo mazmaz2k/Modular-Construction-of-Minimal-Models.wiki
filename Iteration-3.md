@@ -1,0 +1,33 @@
+# Iteration 3
+
+In this iteration, we will have a functional algorithm at our position. we will be working with  system that computes all minimal models of a propositional theory -[WASP](http://alviano.github.io/wasp/) and **test our own theory against it**, we will check on same examples yo see if there is improvement in run time.
+
+ 
+## Total Estimation
+We estimate the work length to be at 4 weeks
+The software would:
+* Test find minimal model - 160 rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/37)
+* Test find minimal model - 400 rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/47)
+* Test Graph construction with large set of rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/46)
+* Test find minimal model - 1200 rules and up . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/48)
+
+ At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
+
+## Retrospective - goals and results:
+### Process, Methods & Tools
+
+* We used Eclipse as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Eclipse  is a resource hog program).
+
+## Rules:
+* Adi  will work on Rules data structure creation.
+* Omri will work on graph data structure creation.
+
+# Missions finished until now:
+
+* Graph return set of sources to rules data structure and it [find minimal model for set of rules by using davis putnam](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/24) 
+* **we are able to find minimal module to small set of clauses** .
+ 
+# Iteration Conclusion:
+Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated.
+
+# Next iteration [Iteration 3](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-3)
