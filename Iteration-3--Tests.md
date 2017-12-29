@@ -1,6 +1,6 @@
 # Iteration 3
 
-In this iteration, we will have a functional algorithm at our position. we will be working with  system that computes all minimal models of a propositional theory -[WASP](http://alviano.github.io/wasp/) and **test our own theory against it**, we will check on same examples yo see if there is improvement in run time.
+In this iteration, we will have a functional algorithm at our position. we will be working with  system that computes all minimal models of a propositional theory -[WASP](http://alviano.github.io/wasp/) and **test our own theory against it**, we will check on same examples and see if there is improvement in run time.
 
  
 ## Total Estimation
