@@ -10,7 +10,7 @@
   * [[Iteration 0 ZFR|Iteration 0 ZFR#Iteration 0 ZFR]]
   * [[Iteration 1 - MVP|Iteration 1- MVP#Iteration 1 - MVP]]
   * [[Iteration 2|Iteration 2#Iteration 2]]
-  * [[Iteration 3 -Tests|Iteration 3 -TESTS]]
+  * [[Iteration 3 -Tests|Iteration 3 -Test]]
   * [[Iteration 4 Final Review | Iteration 4 Final Review]]
 * [[ Documents ]]
 * [Project Management Board](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/projects/1)
