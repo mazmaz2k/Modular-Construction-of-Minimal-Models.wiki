@@ -38,4 +38,4 @@ The software would:
 # Iteration Conclusion:
 Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated.
 
-# Next iteration [Iteration 3](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-3)
+# Next iteration [Iteration 3](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-3--Tests)
