@@ -26,6 +26,8 @@ The software would:
 
 * Graph return set of sources to rules data structure and it [find minimal model for set of rules by using davis putnam](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/24) 
 * **we are able to find minimal module to small set of clauses** .
+* create method that dismantle Strongest Connected component
+*  Receive a set of vertexes from graph DS and put values on each vertex- also checks if the values we put in the variables return SAT if so we change rules DS by the values we found and if not we try different values for the variables
  
 # Iteration Conclusion:
 Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated.
