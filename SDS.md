@@ -84,3 +84,5 @@ This Document will describe the system architecture.
 | 8 | Trying to recover by log file will prove to be ineffective| Medium | we will find more elegant level of code is found for the memory of deleted vertices and rules. |
 | 9 | If no minimum model exists after decomposing the binding element  | Low  | If there is no minimal model, we will use the regular model.. |
 | 10 | Our software functionality  will be rejected by the mentors  | Medium | We will talk about the design on the meetings and keep in touch on regular basis. |
+
+###  [[SDS-Review-Summary]]
