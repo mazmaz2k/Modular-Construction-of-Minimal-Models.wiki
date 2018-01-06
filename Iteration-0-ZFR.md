@@ -43,4 +43,4 @@ The final release date we estimate by 20.06.2018.
 ## Meeting Summaries
 [link to meeting summaries](https://calendar.google.com/calendar/embed?src=k9htb14njhtete6mmgvi659at8%40group.calendar.google.com&ctz=Asia%2FJerusalem)
 
-## Next [Iteration 1 - MVP](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-1--MVP%23Iteration-1---MVP#Iteration-1---MVP) Planning
+## Next [Iteration 1 - MVP](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-1--MVP#Iteration-1---MVP) Planning
