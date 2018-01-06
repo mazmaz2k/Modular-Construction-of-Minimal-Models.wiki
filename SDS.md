@@ -42,7 +42,7 @@ This Document will describe the system architecture.
 
 <img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Graph%20Class%20diagram%20.jpg" width="650" height="300">
 
-###Rules Class Diagrams
+### Rules Class Diagrams
 
 <img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Rules%20class%20diagram.jpg" width="500" height="350">
 
