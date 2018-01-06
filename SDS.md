@@ -31,7 +31,7 @@ This Document will describe the system architecture.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
-- [[user manual]]
+- [user manual](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/User-Manual%23User-Manual)
 - [[sds]]
 - [[SDS Review Summary]]
 
