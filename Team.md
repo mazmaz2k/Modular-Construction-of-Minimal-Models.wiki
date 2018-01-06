@@ -22,7 +22,7 @@ Each Student has a strong and a weak side at coding and understanding,each  memb
 ## Team Values
 
 1. Collaboration between the team members
-2. Adjusting to projects quickly 
+2. Distribution of tasks between team members
 3. Professionalism.
 
 ## Team Communication
