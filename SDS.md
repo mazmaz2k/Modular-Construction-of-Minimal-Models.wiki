@@ -38,19 +38,19 @@ This Document will describe the system architecture.
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-### Deployment Diagrams
+### Graph Class Diagrams
 
-<img src="#" width="650" height="300">
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Graph%20Class%20diagram%20.jpg" width="650" height="300">
 
-### CRC Cards & Class Diagrams
+###Rules Class Diagrams
 
-<img src="#" width="500" height="350">
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Rules%20class%20diagram.jpg" width="500" height="350">
 
-### Behaviour : State Diagrams
-<img src="#" alt="Deployment diagram" width="1000" height="400">
+### Rules & graph Class Diagrams
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/class%20diagram%20-Modular-Construction-of-Minimal-Models.jpg" alt="Deployment diagram" width="1000" height="400">
 
 ### Behaviour : Sequence Diagrams
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Sequence-Modular%20Construction%20Of%20Minimal%20Models.jpg" alt="Deployment diagram" width="1000" height="400">
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Sequence-diagram.jpeg" alt="Deployment diagram" width="1000" height="400">
 ### Persistence
 <img src="#" alt="Deployment diagram" width="1000" height="400">
 
