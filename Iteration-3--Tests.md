@@ -29,6 +29,13 @@ The software would:
 * create method that dismantle Strongest Connected component
 *  Receive a set of vertexes from graph DS and put values on each vertex- also checks if the values we put in the variables return SAT if so we change rules DS by the values we found and if not we try different values for the variables
  
+## Issue Management:
+[link to issues](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/milestone/5)
+# Documentation
+## Manuals:
+* [User Manual](#)
+* [Developers-Manual](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Developer-Manual#Developer-Manual)
+
 # Iteration Conclusion:
 Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated.
 
