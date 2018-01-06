@@ -51,8 +51,6 @@ This Document will describe the system architecture.
 
 ### Behaviour : Sequence Diagrams
 <img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Sequence-diagram.jpeg" alt="Deployment diagram" width="1000" height="400">
-### Persistence
-<img src="#" alt="Deployment diagram" width="1000" height="400">
 
 ### Non-functional Requirements
 * All system’s components are based on Java , as required.
