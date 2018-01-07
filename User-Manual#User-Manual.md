@@ -7,7 +7,7 @@ This is an java project,in this project we implement the algorithm that finds an
 **How To Install:**
 * You can install the alpha release or the final release by your choose
 
-* Download the final release application from jest fork this project.
+* Download the final release application - just fork this project.
 
 * Install the application on the device by tapping on it and accept with all the require terms.
 
