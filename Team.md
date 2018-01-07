@@ -27,5 +27,5 @@ Each Student has a strong and a weak side at coding and understanding,each  memb
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/Modular-Construction-of-Minimal-Models) 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+Please post suggestions and bug report as issues. You can also use the tag 'Minimal_model' at stackoverflow...
 We also have whatsapp group, for fast communication.
