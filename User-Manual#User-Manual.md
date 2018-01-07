@@ -1,4 +1,4 @@
-# This product will find minimal module of SAT problem  in N-CNF form
+### This product will find minimal model of SAT problem  in N-CNF form
 
 **About The Product:**
 
