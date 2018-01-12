@@ -6,10 +6,10 @@ In this iteration, we will have a functional algorithm at our position. we will 
 ## Total Estimation
 We estimate the work length to be at 4 weeks
 The software would:
-* Test find minimal model - 160 rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/37)
-* Test find minimal model - 400 rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/47)
+* Test find minimal model - 160 variables . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/37)
+* Test find minimal model - 400 variables . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/47)
 * Test Graph construction with large set of rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/46)
-* Test find minimal model - 1200 rules and up . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/48)
+* Test find minimal model - 1200 variables and up . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/48)
 
  At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
 
