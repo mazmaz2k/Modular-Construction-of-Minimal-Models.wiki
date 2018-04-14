@@ -45,6 +45,8 @@ The software would:
 * [Developers-Manual](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Developer-Manual#Developer-Manual)
 
 # Iteration Conclusion:
-Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated. Ww also work closly with our mentors and as a result we found a bug after test were done on "K-edge connected component",we Created new method to find node separator.
+**Omri have to change Theory to the "Theory that use K-edge connected component" to "Finding small balanced separators" [link](http://www.wisdom.weizmann.ac.il/~feige/Microsoft0407/fpt.pdf) after test with grid like graph failed to find node separator but return a result with that separate one node each time.
+Now I implement the new theory and preform test on it.**
+Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated. We also work closely with our mentors and as a result we found a bug after test were done on "K-edge connected component",we Created new method to find node separator.
 
 # Next iteration [Iteration 4](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-4)
