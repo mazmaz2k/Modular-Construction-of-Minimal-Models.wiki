@@ -8,6 +8,10 @@ In addition, we will be working with  system that computes all minimal models of
 We estimate the work length to be at 4 weeks
 The software would:
 * Create Test class that will read from TEXT file with graph format  and then we could test several graph formats. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/68)
+* Make memory tests on find node separator in Graph Algorithm. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/76)
+* Compere my algorithm against KaHIP algorithm. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/78)
+* Make memory usage tests of wasp program. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/75)
+* Compere my algorithm against Metis. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/77)
 * Test find minimal model - 160 Rules. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/37)
 * Test find minimal model - 400 Rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/47)
 * Test Graph construction with large set of rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/46)
