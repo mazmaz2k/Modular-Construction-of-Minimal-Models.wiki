@@ -8,8 +8,14 @@ in this iteration, we will have working software, after syncing the join project
 * perfect the sync between the two projects. 
 * Submit the project to JCE collage as final project.
 
+## Issue Management:
+[link to issues](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/milestone/5)
+# Documentation
+## Manuals:
+* [User Manual](#)
+* [Developers-Manual](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Developer-Manual#Developer-Manual)
 
-## Technologies acquired
+### Technologies acquired
 
 ## Retrospective - goals and results
 
