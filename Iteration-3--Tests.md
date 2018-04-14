@@ -1,21 +1,25 @@
 # Iteration 3
 
-In this iteration, we will have a functional algorithm at our position. we will be working with  system that computes all minimal models of a propositional theory -[WASP](http://alviano.github.io/wasp/) and **test our own theory against it**, we will check on same examples and see if there is improvement in run time.
+In this iteration, we will have a functional algorithm at our position.We will **test our Algorithm against existing Algorithms that find vertex separator in graph** like [metis](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview), [KaHIP](https://github.com/schulzchristian/KaHIP/).<br/>
+In addition, we will be working with  system that computes all minimal models of a propositional theory -[WASP](http://alviano.github.io/wasp/) and **test our own theory against it**, we will check on same examples and see if there is improvement in run time.
 
  
 ## Total Estimation
 We estimate the work length to be at 4 weeks
 The software would:
+* Create Test class that will read from TEXT file with graph format  and then we could test several graph formats. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/68)
 * Test find minimal model - 160 Rules. [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/37)
 * Test find minimal model - 400 Rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/47)
 * Test Graph construction with large set of rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/46)
 * Test find minimal model - 1200 Rules and up . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/48)
+* Create new method to find node separator after as a result of the TESTS . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/66)
+
 
  At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
 
 ## Retrospective - goals and results:
 ### Process, Methods & Tools
-
+* After testing with Grid graph [issue](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/67), Omri had to change algorithm to find node separator [issue](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/65).Now tests will postpone after construction the new algorithm, and after they will be made on the new algorithm.
 * We used Eclipse as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Eclipse  is a resource hog program).
 
 ## Rules:
@@ -37,6 +41,6 @@ The software would:
 * [Developers-Manual](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Developer-Manual#Developer-Manual)
 
 # Iteration Conclusion:
-Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated.
+Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated. Ww also work closly with our mentors and as a result we found a bug after test were done on "K-edge connected component",we Created new method to find node separator.
 
 # Next iteration [Iteration 4](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-4)
