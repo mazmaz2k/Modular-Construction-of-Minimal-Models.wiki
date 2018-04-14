@@ -16,7 +16,7 @@ The software would:
 * Test find minimal model - 400 Rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/47)
 * Test Graph construction with large set of rules . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/46)
 * Test find minimal model - 1200 Rules and up . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/48)
-* Create new method to find node separator after as a result of the TESTS . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/66)
+* Create **NEW** method to find node separator as a result of the TESTS . [here is issue link](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/issues/66)
 
 
  At the end of this iteration, we would have also defined software requirements and also our software design, according Mentors requests.
