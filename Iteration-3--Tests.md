@@ -49,4 +49,4 @@ The software would:
 Now I implement the new theory and preform test on it.**<br/>
 Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated. We also work closely with our mentors and as a result we found a bug after test were done on "K-edge connected component",we Created new method to find node separator.
 
-# Next iteration [Iteration 4](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-4)
+# Next iteration [Iteration 4](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-4-Final-Review#iteration-4--final-review)
