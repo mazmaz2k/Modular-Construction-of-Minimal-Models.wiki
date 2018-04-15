@@ -1,5 +1,5 @@
 # Iteration 4  Final Review
-in this iteration, we will have working software, after syncing the join projects, preforming memory tests, preferment tests and and calculate the running time which will test the theory.
+In this iteration, we will have working software, after syncing the join projects, preforming memory tests, preferment tests and and calculate the running time which will test the theory.
 
 ## Iteration goals:
 * Review the results of the various tests of the software.
