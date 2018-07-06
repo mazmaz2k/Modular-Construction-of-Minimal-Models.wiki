@@ -1,6 +1,6 @@
 # Iteration 2
 
-In this iteration we will complete our divided work. create algorithm that rerurn vertexes of strongest connected component . create algorithm that find minimal model of small set of rules we will have usable algorithm by the end of this iteration.
+In this iteration we will complete our divided work. create algorithm that return vertexes of strongest connected component . create algorithm that find minimal model of small set of rules we will have usable algorithm by the end of this iteration.
  
 ## Total Estimation
 We estimate the work length to be at 3 weeks
