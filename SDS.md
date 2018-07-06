@@ -40,17 +40,17 @@ This Document will describe the system architecture.
 
 ### Graph Class Diagrams
 
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Graph%20Class%20diagram%20.jpg" width="650" height="300">
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/doc/UML/Graph%20Class%20diagram%20.jpg" width="650" height="300">
 
 ### Rules Class Diagrams
 
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Rules%20class%20diagram.jpg" width="500" height="350">
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/doc/UML/Rules%20class%20diagram.jpg" width="500" height="350">
 
 ### Rules & graph Class Diagrams
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/class%20diagram%20-Modular-Construction-of-Minimal-Models.jpg" alt="Deployment diagram" width="1000" height="400">
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/doc/UML/class%20diagram%20-Modular-Construction-of-Minimal-Models.jpg" alt="Deployment diagram" width="1000" height="400">
 
 ### Behaviour : Sequence Diagrams
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Sequence-diagram.jpeg" alt="Deployment diagram" width="1000" height="400">
+<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/doc/UML/Sequence-diagram.jpeg" width="1000" height="400">
 
 ### Non-functional Requirements
 * All system’s components are based on Java , as required.
