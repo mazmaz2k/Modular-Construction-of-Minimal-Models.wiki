@@ -13,7 +13,7 @@ This is an java project,in this project we implement the algorithm that finds an
 
 * Run the application on Eclipse IDE.
 
-## **How To Use Modular-Construction-of-Minimal-Models: **
+### **How To Use Modular-Construction-of-Minimal-Models:**
 * You will need txt file within set of clauses, each variable is a number("0" cant be a variable) , separate each rule with "0" number.In the beginning you will need to write(in the txt file) how many rules(clauses) there is.  
 
 * Run the application .
@@ -28,9 +28,9 @@ This is an java project,in this project we implement the algorithm that finds an
 
 * The result is that you will see if there is minimal module it will find it, if not it will write that can find.
 
-## **How To Use Minimal balanced node separator: **
+### **How To Use Minimal balanced node separator:**
 
-* I you would like to run **ONLY** to graph separator algorithm you have to do the following:
+* If you would like to run **ONLY** to graph separator algorithm you have to do the following:
   
 * Run the readGraphFromFileNewAlgorithm.java class which is in Test package.
 
