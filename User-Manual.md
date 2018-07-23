@@ -18,13 +18,15 @@ This is an java project,in this project we implement the algorithm that finds an
 
 * Run the application .
 
-* A GUI screen will open.
+* you have to change the txt file "CnfFile.txt" with the following rules.
 
-* We have to load the txt file press "Read file".
+* First line is to write the number of rules.
 
-* Press "find minimal module".
+* after every rules are in separate line when "0" is mark that end of line
 
-* In the GUI screen you will see if there is minimal module it will find it, if not it will write that can find.
+* body are negative integers head are positive integers
+
+* The result is that you will see if there is minimal module it will find it, if not it will write that can find.
 
 
 **Bug Report:**
